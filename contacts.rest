@@ -10,3 +10,32 @@ GET http://localhost:8080/contacts
 
 ### Get One Contact
 GET http://localhost:8080/contacts/6a47fe621af1d46b84a20c4a
+
+### POST a new contact
+POST http://localhost:8080/contacts
+Content-Type: application/json
+
+{
+    "firstName": "Joshua",
+    "lastName": "Johnson",
+    "email": "joshua@gmail.com",
+    "favoriteColor": "Blue",
+    "birthday": "2000-05-15"
+}
+
+
+### Update Contact
+PUT http://localhost:8080/contacts/6a5189a898498ef5b02ccdf6
+Content-Type: application/json
+
+{
+    "firstName": "Akinlabi",
+    "lastName": "Emmannuel",
+    "email": "updated@gmail.com",
+    "favoriteColor": "Green",
+    "birthday": "2001-05-15"
+}
+
+
+### DELETE Contact
+DELETE http://localhost:8080/contacts/6a5189a898498ef5b02ccdf6
